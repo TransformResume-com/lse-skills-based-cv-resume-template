@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/lse-skills-based-cv-resume-template?ref=github)
 
-![LSE Skills-Based CV Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c33-9ea3-7512-ab8d-b525cdf72217/1797146953536.webp)
+![LSE Skills-Based CV Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c33-9ea3-7512-ab8d-b525cdf72217/1797154092098.webp)
 
 [Download the sample PDF](lse-skills-based-cv-resume-template.pdf)
 
