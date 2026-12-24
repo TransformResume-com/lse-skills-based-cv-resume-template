@@ -10,6 +10,14 @@
 
 A two-page skills-based CV for career changers and Master's students. Skills are grouped under bold headings with achievement bullets, followed by employment history, education, training and a short technical skills list. Serif type, diamond section marks and a clear rule under each title.
 
+## Who this is for
+
+Students and graduates of LSE Skills-Based (LSE) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+LSE Skills-Based resume template, LSE Skills-Based resume, LSE Skills-Based CV, LSE resume template, A4 resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
